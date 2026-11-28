@@ -1,6 +1,6 @@
 site_name: BioPilot CLI
 site_description: Terminal autocompletion for bioinformatics tools, fitted to the version installed in your environment and to your project.
-site_url: https://dedjiabdoul.github.io/biopilot-cli/
+site_url: https://biopilot-cli.dedjitools.com/
 repo_url: https://github.com/DEDJIABDOUL/biopilot-cli
 repo_name: DEDJIABDOUL/biopilot-cli
 edit_uri: edit/main/docs/site/pages/

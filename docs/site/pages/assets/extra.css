@@ -64,14 +64,14 @@ body { background: var(--bp-bg); color: var(--bp-text); -webkit-font-smoothing: 
 .md-tabs__link--active, .md-tabs__link:hover { color: var(--bp-text); }
 .md-tabs__item--active { box-shadow: inset 0 -3px 0 var(--bp-green); }
 
-/* Logo: 30% larger than Material's 1.2rem, and kept in the header on small screens */
-.md-header__button.md-logo { margin: .1rem .4rem; padding: .2rem; }
-.md-header__button.md-logo img, .md-header__button.md-logo svg { height: 1.56rem; width: auto; }
+/* Logo (its SVG is cropped to the dark square): larger than Material's 1.2rem, and kept in the header on small screens */
+.md-header__button.md-logo { margin: 0 .4rem 0 .2rem; padding: .2rem; }
+.md-header__button.md-logo img, .md-header__button.md-logo svg { height: 2rem; width: auto; }
 @media screen and (max-width: 76.234375em) {
   .md-header__button.md-logo { display: block; margin: .1rem .2rem; }
-  .md-header__button.md-logo img, .md-header__button.md-logo svg { height: 1.4rem; }
+  .md-header__button.md-logo img, .md-header__button.md-logo svg { height: 1.7rem; }
 }
-.md-nav__button.md-logo img, .md-nav__button.md-logo svg { height: 3.12rem; width: auto; }
+.md-nav__title .md-nav__button.md-logo img, .md-nav__title .md-nav__button.md-logo svg { height: 3.2rem; width: auto; }
 
 /* Search: plain rectangular field */
 .md-search__form { background: var(--bp-surface); border: 1px solid var(--bp-border); }

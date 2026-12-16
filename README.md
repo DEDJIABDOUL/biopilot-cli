@@ -4,6 +4,8 @@ Terminal autocompletion for bioinformatics. While you type a command, BioPilot s
 
 ![BioPilot in a terminal: typing fastp offers --in1 first, then the read 1 file, then --in2 and its mate, then a derived output name in results/; bwa mem is offered the reference index; biopilot search finds fastp's adapter options. Under the suggestions, the status line names fastp 0.23.4 from the conda environment rnaseq.](docs/demo/demo.gif)
 
+Documentation site: **https://biopilot-cli.dedjitools.com**
+
 - **Local and private:** no account, no network access, no telemetry, no AI service.
 - **Version-aware:** the options come from the version of the tool you really run, and follow `conda activate`.
 - **Project-aware:** files of the expected format first, R1/R2 mates paired, output names derived from inputs.
@@ -255,6 +257,7 @@ BioPilot lists everything it will remove and asks for confirmation: the program,
 
 ## Documentation
 
+- [Documentation site](https://biopilot-cli.dedjitools.com): installation, usage, every command, reference and help.
 - [User guide](./docs/guide.md): what the suggestions are based on, every command, the project file `.biopilot.toml`, settings, privacy, troubleshooting.
 - [Adding a tool to the Catalog](./docs/contributing-tools.md): how to describe a new tool so that BioPilot can suggest its options.
 - [Changelog](./CHANGELOG.md).

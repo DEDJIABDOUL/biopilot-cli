@@ -10,9 +10,11 @@
 | [`biopilot create`](create.md) | create the folders of a standard project layout, recognised at once |
 | [`biopilot sync`](sync.md) | read the real options of the active environment's tools |
 | [`biopilot check`](check.md) | warnings about a command before it runs |
+| [`biopilot complete`](complete.md) | print, as JSON, the suggestions for a command line |
 | [`biopilot info`](info.md) | what the Catalog knows about a tool, a subcommand or an option |
 | [`biopilot learn`](learn.md) | import an installed tool that is not in the Catalog |
 | [`biopilot search`](search.md) | find options by their names and descriptions |
+| [`biopilot specs list`](specs.md) | list the completion specs for general commands |
 | [`biopilot reset-usage`](reset-usage.md) | erase the usage statistics |
 | [`biopilot uninstall`](uninstall.md) | remove BioPilot entirely |
 

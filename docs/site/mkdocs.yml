@@ -92,9 +92,11 @@ nav:
       - create: commands/create.md
       - sync: commands/sync.md
       - check: commands/check.md
+      - complete: commands/complete.md
       - info: commands/info.md
       - learn: commands/learn.md
       - search: commands/search.md
+      - specs: commands/specs.md
       - reset-usage: commands/reset-usage.md
       - uninstall: commands/uninstall.md
   - Reference:
